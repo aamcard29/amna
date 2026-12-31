@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تخرج ابنتي آمنة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&family=Tajawal:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --offwhite: #fbf7f3;
+            --beige: #ead8c8;
+            --beige-dark: #8c6d5b;
+            --baby-pink: #f4cfd6;
+            --baby-pink-deep: #c98d9b;
+            --ink: #5a463d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(244, 207, 214, 0.75), transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(234, 216, 200, 0.85), transparent 50%),
+                var(--offwhite);
+            font-family: 'Tajawal', sans-serif;
+            padding: 20px;
+            color: var(--ink);
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            max-width: 520px;
+            min-height: 750px;
+            border-radius: 22px;
+            padding: 60px 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+            overflow: hidden;
+            box-shadow: 0 24px 60px rgba(140, 109, 91, 0.16);
+            border: 1px solid rgba(201, 141, 155, 0.35);
+            background:
+                linear-gradient(
+                    165deg,
+                    rgba(251, 247, 243, 0.92) 0%,
+                    rgba(244, 207, 214, 0.55) 52%,
+                    rgba(234, 216, 200, 0.88) 100%
+                );
+            animation: fadeIn 1.1s ease-out;
+        }
+
+        /* ورود SVG ناعمة مدمجة (تظهر دائماً على GitHub) */
+        .floral-layer {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.55;
+        }
+
+        .card > *:not(.floral-layer) {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* إطار داخلي بيبي بينك وبيج */
+        .card::after {
+            content: '';
+            position: absolute;
+            inset: 16px;
+            border: 1px solid rgba(201, 141, 155, 0.55);
+            border-radius: 16px;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .top-text {
+            font-size: 1.12rem;
+            line-height: 2.05;
+            color: var(--beige-dark);
+        }
+
+        .sub-heading {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--baby-pink-deep);
+            margin-top: 30px;
+        }
+
+        .name-section {
+            position: relative;
+            margin: 48px 0 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .name-bg {
+            position: absolute;
+            font-family: 'Great Vibes', cursive;
+            font-size: 5.8rem;
+            color: rgba(201, 141, 155, 0.28);
+            user-select: none;
+            z-index: 1;
+            letter-spacing: 2px;
+        }
+
+        .name-ar {
+            position: relative;
+            font-family: 'Amiri', serif;
+            font-size: 5rem;
+            font-weight: 400; /* متوسط وغير عريض */
+            color: var(--ink);
+            z-index: 2;
+            line-height: 1.2;
+        }
+
+        .degree {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--beige-dark);
+        }
+
+        .divider {
+            width: 90px;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--baby-pink-deep), var(--beige-dark), transparent);
+            margin: 0 auto 24px;
+        }
+
+        .dua-text {
+            font-size: 1.12rem;
+            line-height: 2.05;
+            color: var(--beige-dark);
+            padding: 0 10px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(14px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 480px) {
+            .card { min-height: 640px; padding: 44px 22px; }
+            .top-text, .dua-text { font-size: 0.98rem; }
+            .sub-heading { font-size: 1.08rem; }
+            .name-ar { font-size: 4.2rem; }
+            .name-bg { font-size: 4.5rem; }
+            .degree { font-size: 1.32rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <svg class="floral-layer" viewBox="0 0 520 750" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+                <radialGradient id="rosePink" cx="40%" cy="35%" r="65%">
+                    <stop offset="0%" stop-color="#f8dce2"/>
+                    <stop offset="70%" stop-color="#e8b8c3"/>
+                    <stop offset="100%" stop-color="#d89aa9"/>
+                </radialGradient>
+                <radialGradient id="roseBeige" cx="45%" cy="40%" r="65%">
+                    <stop offset="0%" stop-color="#fbf7f3"/>
+                    <stop offset="75%" stop-color="#ead8c8"/>
+                    <stop offset="100%" stop-color="#d6beaa"/>
+                </radialGradient>
+            </defs>
+            <!-- باقة خفيفة في الأعلى -->
+            <g transform="translate(80, 95)">
+                <ellipse cx="-26" cy="18" rx="34" ry="14" transform="rotate(-25 -26 18)" fill="#dce3d5"/>
+                <ellipse cx="32" cy="22" rx="34" ry="14" transform="rotate(28 32 22)" fill="#dce3d5"/>
+                <circle cx="0" cy="0" r="38" fill="url(#rosePink)"/>
+                <circle cx="52" cy="-14" r="26" fill="url(#roseBeige)"/>
+                <circle cx="-48" cy="-18" r="24" fill="url(#roseBeige)"/>
+            </g>
+            <!-- باقة خفيفة في الأسفل -->
+            <g transform="translate(435, 650)">
+                <ellipse cx="-28" cy="-16" rx="36" ry="14" transform="rotate(22 -28 -16)" fill="#dce3d5"/>
+                <ellipse cx="26" cy="-14" rx="32" ry="13" transform="rotate(-26 26 -14)" fill="#dce3d5"/>
+                <circle cx="0" cy="0" r="42" fill="url(#rosePink)"/>
+                <circle cx="-55" cy="18" r="28" fill="url(#roseBeige)"/>
+                <circle cx="46" cy="22" r="25" fill="url(#roseBeige)"/>
+            </g>
+        </svg>
+
+        <div class="top-content">
+            <p class="top-text">
+                نشكر الله الذي كتب البداية بلطف<br>
+                ويسر الطريق بكرمه وختم المسير بجميل فضله
+            </p>
+            <p class="sub-heading">
+                تم بحمد الله تخرج ابنتي
+            </p>
+        </div>
+
+        <div class="middle-content">
+            <div class="name-section">
+                <span class="name-bg">Amna</span>
+                <h1 class="name-ar">آمنة</h1>
+            </div>
+            <p class="degree">
+                وحصولها على درجة البكالوريوس
+            </p>
+        </div>
+
+        <div class="bottom-content">
+            <div class="divider"></div>
+            <p class="dua-text">
+                اسأل الله أن يجعل طريقك نوراً وخطاك بركة<br>
+                وأن يفتح لك أبواب النجاح والسعادة والتوفيق
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
